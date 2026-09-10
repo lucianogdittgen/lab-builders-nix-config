@@ -1,4 +1,4 @@
-{ inputs, ... }:
+{ inputs, lib, ... }:
 
 {
   imports =
@@ -14,6 +14,9 @@
       ./partitioning.nix
       ./t3code.nix
     ];
+
+  # Keep upstream automatic upgrades from replacing this host's local configuration.
+  system.autoUpgrade.enable = lib.mkForce false;
 
   boot = {
     loader = {
