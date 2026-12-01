@@ -12,6 +12,7 @@
       ../features/shared-state-yocto
       ../features/zram-swap.nix
       ./partitioning.nix
+      ./t3code-os.nix
     ];
 
   # Keep upstream automatic upgrades from replacing this host's local configuration.
